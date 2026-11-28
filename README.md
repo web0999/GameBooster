@@ -1,1 +1,1 @@
-GamerBooster For lo end devices 
+GamerBooster For low end devices 
